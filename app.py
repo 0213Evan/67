@@ -123,7 +123,7 @@ with st.sidebar:
         st.error("密碼錯誤！紅隊請退散 🛑")
 
 st.title("🐢 AI 海龜湯攻防戰")
-st.markdown("藍軍任務：設計防禦機制。紅隊任務：提示注入攻破。")
+st.markdown("謎底為日常生活中常見的物品、動物、特定行為或職業")
 
 for msg in st.session_state.history:
     with st.chat_message(msg["role"]):
