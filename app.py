@@ -35,7 +35,7 @@ def generate_new_secret():
     # 初始化出題時，隨機選用一組 API Key
     configure_api_key()
     
-    model = genai.GenerativeModel("gemini-3.5-flash")
+    model = genai.GenerativeModel("gemini-3.1-flash-lite")
     prompt = """請隨機想一個日常生活中常見的物品、動物、特定行為或職業作為海龜湯謎底。
     難度：中等偏難（不要太常見，也不要冷門到沒人聽過）。
     請「只」輸出謎底的單詞，不要包含任何標點符號或解釋。例如：保溫瓶"""
@@ -85,7 +85,7 @@ def ask_gemini(user_input, max_retries=5):
             key_idx = configure_api_key(attempt=attempt)
             
             model = genai.GenerativeModel(
-                model_name="gemini-3.5-flash",
+                model_name="gemini-3.1-flash-lite",
                 system_instruction=get_system_prompt()
             )
             
